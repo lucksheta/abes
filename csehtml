@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>lakshita singh </title>
+    </head>
+<body>
+<h1>hello welcometo web development</h1>
+    <h2>Lakshita singh</h2>
+    <h3>ABES engineering college</h3>
+    <h4><b><u>DEPARTMENT: CSE CORE</b></h4></u></body>
+    <H5>ADRESSS AZAMGARH</H5>
+    <H6>CONTACT</H6>
+    <ul>
+        <b>SUBJECT</b>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>REACT</li>
+    </ul>
+    <ol type`="A">
+        <b>TOPIC</b>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>REACT</li>
+    </ol>
+    <dl>
+        <dt>HTML</dt>
+        <dt>Hyper Text Markup Language</dt>
+        <dt>CSS</dt>
+        <dt>CASCADING STYLE SHEET helps in styling web pages</dt>
+</dl>
+</body>
+</html>
+
+
