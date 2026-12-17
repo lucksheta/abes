@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+font-family:Arial;
+margin:0;
+}
+
+header,footer{
+background:#1e2b8f;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.container{
+width:80%;
+margin:auto;
+padding:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table,th,td{
+border:1px solid black;
+}
+
+th,td{
+padding:10px;
+}
+
+form{
+margin-top:20px;
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin:5px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College Admission 2026</h1>
+</header>
+
+<div class="container">
+
+<h2>Courses and Fees</h2>
+
+<table>
+<tr>
+<th>Course</th>
+<th>Seats</th>
+<th>Fees</th>
+</tr>
+<tr>
+<td>B.Tech CSE</td>
+<td>120</td>
+<td>₹90,000</td>
+</tr>
+<tr>
+<td>BCA</td>
+<td>60</td>
+<td>₹45,000</td>
+</tr>
+</table>
+
+<form>
+<fieldset>
+<legend>Application Form</legend>
+
+Name:
+<input type="text" required>
+
+Email:
+<input type="email" required>
+
+Course:
+<select>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+</select>
+
+Statement:
+<textarea rows="5"></textarea>
+
+<br><br>
+
+<button type="submit">Apply</button>
+
+</fieldset>
+</form>
+
+</div>
+
+<footer>
+&copy; 2026 ABC College
+</footer>
+
+</body>
+</html>
